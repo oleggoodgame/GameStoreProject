@@ -1,0 +1,68 @@
+import 'package:gamestore/model/game.dart';
+
+final games = [
+  Game(
+    'Elden Ring',
+    59.99,
+    9,
+    'An epic open-world action RPG set in a dark fantasy universe.',
+    'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWGEmBiP5KVcOQlolDzxO8yAivAtQXu4TqEQAjkGktDj2mdZBThtQ4yY_zB7O8pVOSw3s&usqp=CAU',
+    false,
+  ),
+  Game(
+    'Stardew Valley',
+    14.99,
+    10,
+    'A relaxing farming simulator with a charming pixel art style.',
+    'https://cdn.dlcompare.com/game_tetiere/upload/gameimage/file/8378.jpeg',
+    false,
+  ),
+  Game(
+    'Cyberpunk 2077',
+    39.99,
+    8,
+    'A futuristic action RPG set in Night City, full of stories and choices.',
+    'https://www.vice.com/wp-content/uploads/sites/2/2025/06/Cyberpunk-2077-on-Switch-2-is-a-Wildly-Incredible-Achievement-Review.jpg',
+    false,
+  ),
+  Game(
+    'Hades',
+    24.99,
+    9.5,
+    'A fast-paced roguelike dungeon crawler with Greek mythology.',
+    'https://cdn1.epicgames.com/min/offer/2560x1440-2560x1440-5e710b93049cbd2125cf0261dcfbf943.jpg',
+    false,
+  ),
+  Game(
+    'Minecraft',
+    26.95,
+    10,
+    'A sandbox game about placing blocks and going on adventures.',
+    'https://ixbt.online/gametech/covers/2023/11/28/nova-filepond-AVmG1h.jpg',
+    false,
+  ),
+  Game(
+    'The Witcher 3: Wild Hunt',
+    29.99,
+    10,
+    'A rich RPG filled with deep storytelling, battles, and exploration.',
+    'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/ad9240e088f953a84aee814034c50a6a92bf4516/header.jpg?t=1749199563',
+    false,
+  ),
+  Game(
+    'Hollow Knight',
+    14.99,
+    9,
+    'A beautiful hand-drawn metroidvania with deep lore and exploration.',
+    'https://images.squarespace-cdn.com/content/v1/613ef8a0a3de987d28d14431/1631938972681-8VLLKUOL83VHB0KH2S4L/promo_collection_banner.jpg',
+    false,
+  ),
+  Game(
+    'Celeste',
+    19.99,
+    8.5,
+    'A challenging platformer about climbing a mountain and mental health.',
+    'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Celeste_box_art_full.png/1200px-Celeste_box_art_full.jpg',
+    false,
+  ),
+];
